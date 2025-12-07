@@ -1,0 +1,1385 @@
+ * {
+     box-sizing: border-box;
+     font-family: 'roboto';
+ }
+
+ body {
+     background-color: black;
+     margin: 50px 40px;
+
+ }
+
+ /* Header section */
+ header {
+     background-color: #BE1010;
+ }
+
+ nav {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+ }
+
+ nav ul {
+     display: flex;
+     list-style: none;
+     padding: 0;
+     margin: 0;
+ }
+
+ .nav-link {
+     text-decoration: none;
+     padding: 10px 15px;
+     color: white;
+     margin: 0 10px;
+     cursor: pointer;
+     font-size: 20px;
+ }
+
+ .nav-link:hover {
+     color: yellow;
+ }
+
+ .logo {
+     width: 150px;
+     height: auto;
+ }
+
+ .signup-icon {
+     color: white;
+     width: 30px;
+     font-size: 30px;
+     margin-right: 30px;
+
+ }
+
+ .search-box {
+     padding: 10px 15px;
+     border-radius: 10px;
+     background-color: gainsboro;
+     border: 1px solid black;
+     width: 300px;
+ }
+
+ @media (max-width: 767px) {
+     nav {
+         flex-direction: column;
+         align-items: flex-start;
+     }
+
+     nav ul {
+         flex-direction: column;
+         gap: 10px;
+     }
+
+     .search-box {
+         width: 100%;
+         margin-top: 10px;
+     }
+
+     .nav-link {
+         font-size: 18px;
+         padding: 10px;
+     }
+
+     .signup-icon {
+         font-size: 24px;
+         margin: 10px 0;
+     }
+ }
+
+ /* footer section */
+ .footer-section {
+     background-color: #BE1010;
+     padding: 40px 20px;
+     margin-top: 0;
+ }
+
+ .footer-container {
+     display: grid;
+     grid-template-columns: repeat(4, 1fr);
+     gap: 10px;
+     width: 100%;
+     height: auto;
+ }
+
+ .footer-card {
+     display: flex;
+     flex-direction: column;
+     align-items: flex-start;
+     text-align: left;
+     padding: 10px;
+     color: white;
+     line-height: 1.6;
+ }
+
+ .footer-card h2 {
+     margin: 0 0 12px 0;
+     font-size: 25px;
+     text-align: left;
+     padding: 0;
+     width: 100%;
+ }
+
+ .footer-card ul {
+     list-style: none;
+     padding: 0;
+     margin: 0;
+ }
+
+ .footer-card ul li {
+     font-size: 20px;
+     margin: 5px 0;
+ }
+
+ .footer-item {
+     display: flex;
+     align-items: flex-start;
+     gap: 8px;
+     text-align: left;
+     width: 100%;
+     margin: 0 0 15px 0;
+
+ }
+
+ .footer-item p {
+     margin: 0;
+     padding: 0;
+     line-height: 1.4;
+     text-align: left;
+     font-size: 20px;
+ }
+
+ .footer-item i {
+     font-size: 25px;
+ }
+
+ .footer-divider {
+     color: white;
+ }
+
+ .footer-bottom {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 38px;
+     text-align: center;
+     width: 100%;
+ }
+
+ .footer-divider p {
+     font-size: 18px;
+     margin: 0;
+ }
+
+ .footer-line {
+     border-bottom: 2px solid white;
+     width: 100%;
+     margin-top: 10px;
+     margin-bottom: 30px;
+ }
+
+ .icons-footer {
+     display: flex;
+     justify-content: center;
+     font-size: 25px;
+     gap: 10px;
+     align-items: end;
+ }
+
+ footer {
+     margin-top: 20px;
+ }
+
+ @media (max-width: 767px) {
+     .footer-container {
+         grid-template-columns: 1fr;
+     }
+
+     .footer-card h2 {
+         font-size: 18px;
+     }
+
+     .footer-card ul li,
+     .footer-item p {
+         font-size: 14px;
+     }
+
+     .footer-item i {
+         font-size: 18px;
+     }
+
+ }
+
+ /* Donor Signup section */
+ #donor-container {
+     background-color: white;
+     width: 100%;
+     height: auto;
+     padding: 40px;
+
+ }
+
+ .donor-form {
+     width: 80%;
+     border: 1px solid black;
+     border-radius: 10px;
+     height: auto;
+     /* padding: 10px; */
+     margin: 0 auto;
+ }
+
+ .form-row {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 10px;
+     width: 100%;
+
+ }
+
+ .donor-head {
+     background-color: #BE1010;
+     text-align: center;
+     margin-top: 0;
+     padding: 10px;
+     width: 100%;
+     color: white;
+     font-size: 30px;
+     border-top-left-radius: 10px;
+     border-top-right-radius: 10px;
+     margin-bottom: 80px;
+
+ }
+
+ .field-with-box {
+     padding: 10px;
+     display: flex;
+     flex-direction: column;
+     margin: 0 30px;
+
+
+ }
+
+ .field-with-box label {
+     margin-bottom: 10px;
+     font-size: 20px;
+
+ }
+
+ .field-with-box input {
+     padding: 8px;
+     border: 1px solid black;
+     border-radius: 6px;
+ }
+
+ .signUp {
+     background-color: #BE1010;
+     width: 100px;
+     border-radius: 6px;
+     padding: 10px;
+     border: none;
+     color: white;
+     text-align: center;
+     font-size: 20px;
+     margin-bottom: 40px;
+ }
+
+ .captcha-box {
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     margin: 20px 0;
+ }
+
+ .captcha-box label {
+     margin-bottom: 8px;
+     font-size: 18px;
+ }
+
+ .captcha-box p {
+     color: #BE1010;
+     font-size: 30px;
+ }
+
+ .captcha-box input {
+     padding: 15px 18px;
+     border: 1px solid black;
+     margin-bottom: 10px;
+     width: 200px;
+     font-size: 16px;
+ }
+
+ @media (max-width: 767px) {
+     .form-row {
+         grid-template-columns: 1fr;
+     }
+
+     field-with-box {
+         margin: 0 10px;
+     }
+
+     .donor-form {
+         width: 95%;
+         padding: 15px;
+     }
+
+     .donor-head {
+         font-size: 24px;
+         padding: 8px;
+     }
+
+     .captcha-box input {
+         width: 100%;
+         max-width: 250px;
+     }
+
+     .signUp {
+         width: 100%;
+         max-width: 250px;
+         font-size: 18px;
+     }
+ }
+
+ /* Home section */
+ .home-container {
+     background-color: gainsboro;
+     display: grid;
+     grid-template-columns: 1fr 600px;
+     align-items: center;
+ }
+
+ .home-card img {
+     width: 100%;
+     height: auto;
+ }
+
+ .home-card1 {
+     margin: auto 10px;
+ }
+
+ .become-doner {
+     padding: 20px;
+     width: 200px;
+     background-color: #BE1010;
+     color: white;
+     cursor: pointer;
+     font-size: 16px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     border-radius: 6px;
+     border: none;
+     text-transform: uppercase;
+     margin: 0 auto;
+     text-decoration: none;
+ }
+
+ @media (max-width: 767px) {
+     .home-container {
+         grid-template-columns: 1fr;
+     }
+ }
+
+ .our-services {
+     height: auto;
+     width: 100%;
+     background-color: white;
+     padding: 20px;
+ }
+
+ .service {
+     text-align: center;
+     font-size: 30px;
+ }
+
+ .service-container {
+     display: flex;
+     gap: 20px;
+     padding: 20px;
+     width: 100%;
+     justify-content: center;
+     flex-wrap: wrap;
+ }
+
+ .service-card {
+     flex: 1 1 250px;
+     display: flex;
+     flex-direction: column;
+     border-radius: 15px;
+     box-shadow: 3px 3px 3px gray;
+     padding: 15px;
+     text-align: center;
+     text-transform: capitalize;
+     gap: 20px;
+     justify-content: center;
+     align-items: center;
+
+ }
+
+ .service-card img {
+     width: 200px;
+     height: 200px;
+     border-radius: 10px;
+ }
+
+ .service-content {
+     text-align: center;
+     margin: 0 auto;
+     font-weight: bold;
+     text-transform: capitalize;
+     max-width: 800px;
+     font-size: 20px;
+
+ }
+
+ @media (max-width: 767px) {
+     .service-container {
+         flex-direction: column;
+         align-items: center;
+         gap: 15px;
+     }
+
+     .service-card {
+         flex: 1 1 100%;
+         max-width: 90%;
+         padding: 10px;
+     }
+
+     .service-card img {
+         width: 150px;
+         height: 150px;
+     }
+
+     .service-content {
+         font-size: 16px;
+         max-width: 95%;
+
+         padding: 10px;
+     }
+ }
+
+ .blood-container {
+     background-color: #BE1010;
+     width: 100%;
+     height: auto;
+     display: flex;
+     flex-wrap: wrap;
+     gap: 20px;
+ }
+
+ .blood-card {
+     flex: 1;
+     line-height: 1.4;
+     /* max-width: 300px;    */
+     text-transform: capitalize;
+     color: white;
+     padding: 20px;
+
+ }
+
+ .blood-card h2 {
+     text-align: center;
+     font-size: 30px;
+
+ }
+
+ .blood-card1 {
+     flex: 1;
+ }
+
+ .blood-card1 img {
+     width: 100%;
+     height: auto;
+     object-fit: cover;
+ }
+
+ .learn {
+     color: yellow;
+ }
+
+ @media (max-width: 767px) {
+     .blood-container {
+         flex-direction: column;
+         align-items: center;
+     }
+ }
+
+ #donation-container {
+     width: 100%;
+     background-color: white;
+     padding: 10px;
+     text-align: center;
+ }
+
+ #donation-container h2 {
+     font-size: 35px;
+ }
+
+ .donor-content {
+     font-size: 20px;
+     margin-bottom: 80px;
+     text-align: center;
+ }
+
+ .donation-card {
+     display: flex;
+     gap: 30px;
+     padding: 20px;
+     flex-wrap: wrap;
+     justify-content: center;
+     min-height: 350px;
+ }
+
+ .donation-card1 {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     border: 4px solid gray;
+     width: 400px;
+     position: relative;
+     padding-top: 100px;
+     text-align: center;
+     padding-left: 20px;
+     padding-right: 20px;
+     line-height: 1.4;
+
+ }
+
+ .donation-card1 img {
+     width: 150px;
+     height: 150px;
+     object-fit: cover;
+     border-radius: 50%;
+     border: 4px solid gray;
+     position: absolute;
+     top: -50px;
+     left: 50%;
+     transform: translateX(-50%);
+     background-color: white;
+     z-index: 1;
+
+ }
+
+ @media (max-width: 767px) {
+     .donation-card {
+         flex-direction: column;
+         gap: 20px;
+         height: auto;
+         padding: 10px;
+     }
+
+     .donation-card1 {
+         width: 90%;
+         padding-top: 80px;
+         font-size: 16px;
+     }
+
+     .donation-card1 img {
+         width: 100px;
+         height: 100px;
+         top: -40px;
+         border-width: 3px;
+     }
+ }
+
+ /* About us section */
+ #about-us {
+     background-image: url('istockphoto-1479300982-2048x2048.jpg');
+     background-size: cover;
+     background-position: center;
+     background-color: rgba(46, 53, 60, 0.934);
+ }
+
+ .about-us-container {
+     width: 100%;
+     display: flex;
+     flex-direction: column;
+     padding: 40px 0;
+     background-color: rgba(0, 0, 0, 0.6);
+ }
+
+ .about-us-card {
+     border: 1px solid white;
+     color: white;
+     background-color: rgba(75, 85, 95, 0.767);
+     border-radius: 10px;
+     font-size: 20px;
+     padding: 20px;
+     text-transform: capitalize;
+ }
+
+ .about-us-container h2 {
+     color: white;
+     text-transform: capitalize;
+     font-size: 30px;
+ }
+
+ .about-us-content {
+     max-width: 1200px;
+     margin: 0 auto;
+     padding: 0 20px;
+ }
+
+ .line {
+     border-bottom: 2px solid white;
+     width: 100%;
+     margin-bottom: 30px;
+ }
+
+ .donate-now {
+     width: 200px;
+     background-color: #BE1010;
+     color: white;
+     padding: 20px;
+     font-size: 18px;
+     border-radius: 5px;
+     margin-top: 20px;
+     margin-right: 20px;
+     border: none;
+ }
+
+ .register-now {
+     width: 200px;
+     background-color: #BE1010;
+     color: white;
+     padding: 20px;
+     font-size: 18px;
+     border-radius: 5px;
+     margin-top: 20px;
+     border: none;
+     text-decoration: none;
+ }
+
+ button i {
+     font-size: 20px;
+     margin-right: 8px;
+
+ }
+
+ .container1 {
+     background-color: rgba(128, 128, 128, 0.481);
+ }
+
+ .container2 {
+     background-color: rgba(6, 73, 35, 0.379);
+ }
+
+ .container3 {
+     background-color: rgb(86, 6, 6);
+     margin-top: 40px;
+ }
+
+ @media (max-width: 767px) {
+     .donate-button {
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         gap: 10px;
+     }
+ }
+
+ /* Organ donation section */
+ .eligible-section {
+     position: relative;
+     width: 100%;
+     height: 450px;
+
+ }
+
+ .blood-image {
+     width: 100%;
+     height: 100%
+ }
+
+ .eligible-content {
+     position: absolute;
+     top: 50%;
+     left: 20%;
+     color: #BE1010;
+     transform: translate(-50%, -50%);
+ }
+
+ .eligible-content h2 {
+     font-size: 42px;
+     margin-bottom: 40px;
+     width: 100px;
+ }
+
+ .eligible {
+     background-color: #BE1010;
+     color: white;
+     border: none;
+     padding: 12px 40px;
+     font-size: 18px;
+     border-radius: 6px;
+     cursor: pointer;
+     text-decoration: none;
+ }
+
+ .looking-for-container {
+     background-color: #ffe4e1;
+     text-transform: capitalize;
+     padding-top: 40px;
+ }
+
+ .details-container {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     width: 100%;
+     height: auto;
+
+ }
+
+ .details-card {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 20px;
+     width: 100%;
+     padding: 20px;
+
+ }
+
+ .looking-content {
+     font-size: 25px;
+     color: #BE1010;
+     text-align: center;
+     font-weight: bold;
+     width: 80%;
+     margin: 30px auto;
+
+ }
+
+ .image-grod {
+     width: 100%;
+     height: 100%;
+ }
+
+ .image-grid img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+     display: block;
+
+ }
+
+ .grid-card {
+     background-color: white;
+     padding: 20px;
+     height: 250px;
+     width: 300px;
+ }
+
+ .details-grid {
+     background-color: #BE1010;
+     color: white;
+     padding: 20px 60px;
+     line-height: 2;
+     font-weight: bold;
+
+ }
+
+ .blood-content {
+     background-color: #ffe4e1;
+     padding: 20px;
+     text-align: center;
+     font-size: 25px;
+     margin: 0 auto;
+
+ }
+
+ @media (max-width: 767px) {
+     .eligible-section {
+         height: 300px;
+     }
+
+     .eligible-content h2 {
+         font-size: 20px;
+         margin-bottom: 20px;
+         /* width: auto;  */
+     }
+
+     .eligible {
+         font-size: 16px;
+         padding: 10px 15px;
+         width: auto;
+     }
+ }
+
+ @media (max-width: 767px) {
+     .details-container {
+         grid-template-columns: 1fr;
+     }
+
+     .details-card {
+         grid-template-columns: 1fr;
+     }
+
+     .looking-content {
+         font-size: 20px;
+         width: 100%;
+     }
+
+     .grid-card {
+         width: 100%;
+         height: auto;
+     }
+ }
+
+ /* Location Section */
+ #location-section {
+     background-color: white;
+     padding: 20px;
+ }
+
+ .location-container {
+     margin: 0 auto;
+     max-width: 1400px;
+ }
+
+ .location-container h1 {
+     margin-left: 40px;
+     font-size: 42px;
+ }
+
+ .location-details {
+     margin: 20px;
+     padding: 20px;
+ }
+
+ .loc-form {
+     display: flex;
+     flex-direction: row;
+     gap: 20px;
+     padding: 15px;
+ }
+
+ .loc-form input,
+ .loc-form button {
+     padding: 14px 18px;
+     width: 300px;
+     font-size: 16px;
+ }
+
+ .loc-form button {
+     background-color: #BE1010;
+     color: white;
+     cursor: pointer;
+     width: 100px;
+
+ }
+
+ .summary-container {
+     display: grid;
+     grid-template-columns: 400px 1fr;
+     width: 100%;
+     height: auto;
+     box-shadow: 2px 2px 2px gray;
+     border-top: 3px solid gray;
+ }
+
+ .summary {
+     display: flex;
+     flex-direction: column;
+     background-color: lightgray;
+ }
+
+ .summary-card {
+     border: 2px solid grey;
+     background-color: white;
+     margin: 20px;
+     padding: 15px;
+
+ }
+
+ .line1 {
+     border-bottom: 2px solid black;
+     width: 80%;
+     margin-bottom: 10px auto;
+ }
+
+ .summary-location {
+     display: flex;
+     flex-direction: column;
+ }
+
+ .summary-location input {
+     width: 300px;
+     margin: 20px 0;
+     padding: 12px 16px;
+     align-self: flex-end;
+     margin-right: 10px;
+ }
+
+ .summary-location-container {
+     display: grid;
+     grid-template-columns: 1fr;
+     gap: 20px;
+ }
+
+ .summary h2 {
+     margin-left: 40px;
+ }
+
+ .location-item {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+     margin: 8px 0;
+ }
+
+ .location-item i {
+     font-size: 20px;
+ }
+
+ .location-item p {
+     font-size: 20px;
+ }
+
+ .loc-card1 {
+     display:flex;
+     /* grid-template-columns: 100px 1fr; */
+     padding: 15px;
+     width: 100%;
+ }
+
+ .loc-card1 img {
+     width: 30%;
+     height: auto;
+     object-fit: cover;
+ }
+
+ .loc-details {
+     display: flex;
+     flex-direction: column;
+     gap: 10px;
+     background-color: lightgray;
+     width: 100%;
+     line-height: 0;
+     padding-left: 20px;
+ }
+
+ .loc-details input {
+     width: 300px;
+     margin-top: 10px;
+     padding: 12px 16px;
+     align-self: flex-start;
+     margin-right: 10px;
+ }
+
+ .button-row {
+     display: flex;
+     gap: 10px;
+     margin: 10px 0;
+ }
+
+ .loc-button,
+ .loc-button1 {
+     width: 100px;
+     font-size: 16px;
+     border-radius: 4px;
+     border: none;
+     padding: 8px 12px;
+ }
+
+ .loc-button {
+     background-color: #BE1010;
+     color: white;
+ }
+
+ .loc-button1 {
+     background-color: rgb(190, 128, 13);
+ }
+
+ .button-row-login {
+     display: flex;
+     gap: 2px;
+     margin: 10px 0;
+     align-items: center;
+ }
+
+ .loc-login {
+    
+     font-size: 16px;
+     background-color: #BE1010;
+     color: white;
+     cursor: pointer;
+     text-decoration: none;
+     text-align: center;
+     padding:20px 20px;
+     border: black;
+
+ }
+
+ .line2 {
+     width: 100%;
+     border-bottom: 2px solid black;
+     margin: 20px 0;
+ }
+
+ .contact-section {
+     display: flex;
+     flex-direction: column;
+
+ }
+
+ .line3 {
+     border-bottom: 2px solid black;
+     width: 300px;
+     margin-bottom: 20px;
+ }
+
+ .contact-address,
+ .contact-person {
+     line-height: 0;
+     font-size: 20px;
+ }
+
+ @media (max-width: 767px) {
+     .loc-form {
+         flex-direction: column;
+         align-items: stretch;
+     }
+
+     .loc-form input,
+     .loc-form button {
+         width: 100%;
+     }
+     .summary-container {
+         grid-template-columns: 1fr;
+     }
+     .summary-location input {
+         width: 100%;
+         align-self: center;
+         margin-right: 0;
+     }
+     .loc-card1 {
+         flex-direction: column;
+         align-items: center;
+     }
+     .loc-card1 img {
+         width: 100%;
+         height: auto;
+         margin-bottom: 15px;
+     }
+     .loc-details {
+         width: 100%;
+         padding: 15px;
+     }
+     .contact-address,
+     .contact-person {
+         font-size: 14px;
+     }
+ }
+ /* Donor login page */
+ #donor-login{
+    background-color: white;
+    padding: 40px 20px;
+    
+ }
+ .login-container{
+    box-shadow: 4px 4px 4px 4px gray;
+    margin: 0 auto;
+    padding: 30px;
+    height: auto;
+    max-width: 1000px;  
+ }
+ .donor-container{
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 20px;
+ }
+ .line4 {
+     border-bottom: 2px solid gray;
+     width:100%;
+     margin:30px 0;
+ }
+ .donor-card{
+    padding: 5px;
+ }
+ .card1{
+    border: 1px solid gray;
+    background-color: gainsboro;
+    border-radius: 8px;
+    height: 200px;
+    width:100%;
+    margin: 0 auto;
+    padding: 20px;
+  
+ } 
+ .card1 label{
+    font-size: 20px;
+    font-weight: bold;   
+    text-align: left;
+    
+ }
+.input-button-row  input {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  
+}
+.input-button-row {
+  display: flex;            
+  gap: 10px;                 
+  align-items: center;        
+}
+
+.otp, .register {
+  background-color: #BE1010;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 25px;
+  font-size: 20px;
+ }
+.register{
+     cursor: pointer;
+     margin-left: 20px;
+     text-decoration: none;
+}
+.card2 i {
+  color: green;
+  font-size: 30px;
+  margin-right: 8px;
+ 
+}
+.card2 p{
+    font-size: 20px;
+    padding-left: 20px;
+}
+@media (max-width: 767px) {
+  .donor-container {
+    grid-template-columns: 1fr; 
+  }
+  .otp, .register {
+    width: 100%; 
+    text-align: center;
+  }
+}
+/* Modal section */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.5);
+ 
+}
+.modal:target {
+  display: block;
+}
+.modal-content {
+  background: #fff;
+  position: absolute;
+  margin:0;
+  padding: 20px; 
+  width: 600px;
+  height: 300px; 
+  top: 20px;  
+  right: 20px;
+}
+.age-options {
+  display: flex; 
+  gap: 10px;
+  margin: 40px 0;
+}
+.age-options button {
+  padding:10px 12px;
+  font-size: 16px;  
+}
+
+#ageMessage {
+  margin-top: 15px;
+  font-size: 16px;
+}
+.close {
+  float: right;
+  font-size: 24px;
+  text-decoration: none;
+  color: #aaa;
+}
+/* login section */
+#login-section{
+    background-color: white;
+    padding: 20px;
+} 
+.login-donor{
+    margin:20px auto;
+    max-width:1000px;
+}     
+.login-donor h2{
+    text-align: center;
+    margin-bottom: 100px;
+    font-size: 30px;
+       
+}
+.login-page-container{
+    display: flex;
+    gap: 60px;
+    padding: 20px;
+    align-items: stretch;
+    width: 800px;
+    text-transform: capitalize;
+
+} 
+.donor-form1{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    flex: 2;
+    width: 100%;
+    font-size: 20px;
+    
+} 
+.donor-form1 p{
+    text-align: center;
+}
+.line5{
+    border-bottom: 2px solid black;
+    width: 100%;
+    margin-bottom: 10px;
+} 
+.form-button, .donor-btn{
+    width: 100%;
+    padding: 20px;
+    text-decoration: none;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    border: none;
+    text-transform: capitalize;
+    font-size: 20px;
+    text-align: center;
+    
+}
+.form-button{
+    background-color: #BE1010;
+}
+.donor-btn{
+    background-color: rgb(4, 146, 4);
+}.donor-img{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 40px;
+}
+
+.donor-img img{
+    width:150%;
+    height: 100%;
+    object-fit: cover;
+    
+    
+}
+.fpassword{
+    text-decoration: none;
+    color: #BE1010;
+}
+@media (max-width: 767px) {
+  .login-page-container {
+    flex-direction: column;   
+    width: 100%;             
+  }
+  .donor-form1 {
+    width: 100%;              
+  }
+  .donor-img {
+    width: 100%;              
+    margin-top: 20px;        
+  }
+  .donor-img img {
+    width: 400px;              
+    height: 400px;             
+    object-fit: cover;
+  }
+}
+/* Donor Profile Section */
+#donor-profile-section{
+    background-color: white;
+    padding: 20px;
+}
+.donor-profile-container{
+    margin: 30px auto;
+    max-width: 1000px;
+}
+.donor-profile-container h2{
+    font-size: 40px;
+    margin-left: 30px;
+}
+.donor-profile-container h3,.donor-profile-container p{
+    
+    margin-left: 20px;
+    text-transform: capitalize;
+}
+.profile-container{
+    display: flex;
+    gap: 40px;
+    font-size: 20px;
+}
+.profile-info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    width: 100%;
+    margin-bottom: 20px;
+    
+}
+.profile-img{    
+    
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.profile-img img{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    
+    }
+.line6{
+    border-bottom: 2px solid black;
+    width: 100%;
+    margin: 20px 0;
+}
+.verification{
+    width: 100%;
+    padding: 25px;
+    color: white;
+    background-color: #BE1010;
+    text-decoration: none;
+    text-transform: capitalize;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+}
+@media (max-width: 768px) {
+  .profile-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .profile-info {
+    width: 100%;
+  }
+  .profile-img {
+    width: 100%;
+    margin-top: 20px;
+  }
+  .profile-img img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+
+
+
+
+
+  
